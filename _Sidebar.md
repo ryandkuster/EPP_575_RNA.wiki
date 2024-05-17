@@ -9,6 +9,8 @@
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-4">Day 4</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-5">Day 5</a></li>
   </ul>
+</details>
+<details>
   <summary>Labs : Command Line</summary>
   <ul>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/01-Introducting-the-Shell">Introducing the Shell</a></li>
