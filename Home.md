@@ -2,10 +2,6 @@
 
 Course syllabus and content will be posted here as the course progresses. Be sure to check back soon!
 
-### Before the workshop begins, please check out:
-
-[[Getting started with UTIA Computing Resources]]
-
 ### Agenda
 
 - [[Day 1]] - Wednesday, June 5
@@ -14,12 +10,16 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 - [[Day 4]] - Monday, June 10
 - [[Day 5]] - Tuesday, June 11
 
-[Link to Software Carpentry](https://swcarpentry.github.io/shell-novice/)
+### Before the workshop begins, please check out:
+
+[[Getting started with UTIA Computing Resources]]
 
 
-The directory we are using on sphinx:
+### The directory we are using on sphinx:
 ```
 TBA
 ```
 
+### Other useful links!
+[Link to Software Carpentry](https://swcarpentry.github.io/shell-novice/)
 Here is a non-exhaustive list of [[Most Commonly Used Commands]].
