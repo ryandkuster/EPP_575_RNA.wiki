@@ -5,10 +5,10 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 ### Agenda
 
 - [[Day 1]] - Wednesday, June 5
-- [[Day 2]] - Thursday, June 6
-- [[Day 3]] - Friday, June 7
-- [[Day 4]] - Monday, June 10
-- [[Day 5]] - Tuesday, June 11
+- [[Day 2]] - Thursday, June 6 🧊 
+- [[Day 3]] - Friday, June 7 🧊 
+- [[Day 4]] - Monday, June 10 🧊 
+- [[Day 5]] - Tuesday, June 11 🧊 
 
 ### Before the workshop begins, please check out:
 
