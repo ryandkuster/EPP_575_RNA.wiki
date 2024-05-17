@@ -5,3 +5,5 @@
   * [Day 3](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-3)
   * [Day 4](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-4)
   * [Day 5](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-5)
+# CLI Labs
+# RNA-Seq Labs
