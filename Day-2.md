@@ -13,9 +13,9 @@
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   | [[07 Finding Things]]     |                                    |              |
-|10:30   |                           |                                    |              |
+|10:30   | File formats: gff3        |                                    |              |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
-|11:00   |                           |                                    |              |
+|11:00   |[[Introduction to RNA-Seq]]|                                    |              |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
