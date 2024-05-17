@@ -17,7 +17,7 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 [[Getting started with UTIA Computing Resources]]
 
 
-### The directory we are using on sphinx:
+### The directory we are using on ISAAC-NG:
 ```
 TBA
 ```
