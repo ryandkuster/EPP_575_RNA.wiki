@@ -1,9 +1,13 @@
-# [Home](https://github.com/ryandkuster/EPP_575_RNA/wiki)
-# Days
-  * [Day 1](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-1)
-  * [Day 2](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-2)
-  * [Day 3](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-3)
-  * [Day 4](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-4)
-  * [Day 5](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-5)
-# CLI Labs
-# RNA-Seq Labs
+# Sidebar
+
+## [Home](Home)
+
+<details>
+  <summary>Days</summary>
+  <ul>
+    <li><a href="/wiki/Day-1">Day 1</a></li>
+    <li><a href="/wiki/Day-2">Day 2</a></li>
+    <li><a href="/wiki/Day-3">Day 3</a></li>
+    <!-- Add more days as needed -->
+  </ul>
+</details>
