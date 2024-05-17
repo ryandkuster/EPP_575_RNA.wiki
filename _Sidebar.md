@@ -1,5 +1,5 @@
 * [Home](https://github.com/ryandkuster/EPP_575_RNA/wiki)
-* [Days](https://github.com/jacksonhturner/orthogarden/wiki/Configuration)
+* [Days]
   * [Day 1](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-1)
   * [Day 2](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-2)
   * [Day 3](https://github.com/ryandkuster/EPP_575_RNA/wiki/Day-3)
