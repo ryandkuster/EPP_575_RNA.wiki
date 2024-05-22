@@ -20,7 +20,7 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 
 ### The directory we are using on ISAAC-NG:
 ```
-TBA
+/lustre/isaac/proj/UTK0298
 ```
 
 ### The data used for the RNA-Seq analyses
