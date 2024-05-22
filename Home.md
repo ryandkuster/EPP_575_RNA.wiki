@@ -27,6 +27,10 @@ TBA
 
 [CPK28-NLP7 module integrates cold-induced Ca2+ signal and transcriptional reprogramming in Arabidopsis](https://www.science.org/doi/full/10.1126/sciadv.abn7901)
 
+[Raw data on NCBI](https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA815365)
+
+[Raw data on ENA](https://www.ebi.ac.uk/ena/browser/view/PRJNA815365)
+
 [TAIR10 Reference genome](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001735.4/)
 
 
