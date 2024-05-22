@@ -1,0 +1,22 @@
+# Get base R
+https://mirrors.nics.utk.edu/cran/
+
+# Install RStudio Desktop (posit) from this link
+https://posit.co/downloads/
+
+# From an interactive R session or RStudio, install the following packages
+
+```
+if (!requireNamespace("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+
+BiocManager::install("DESeq2")
+BiocManager::install("tximport")
+BiocManager::install("GenomicFeatures")
+BiocManager::install("clusterProfiler")
+BiocManager::install("pathview")
+BiocManager::install("enrichplot")
+
+install.packages(tidyverse)
+install.packages(pheatmap)
+```
