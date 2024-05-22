@@ -23,6 +23,13 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 TBA
 ```
 
+### The data used for the RNA-Seq analyses
+
+[CPK28-NLP7 module integrates cold-induced Ca2+ signal and transcriptional reprogramming in Arabidopsis](https://www.science.org/doi/full/10.1126/sciadv.abn7901)
+
+[TAIR10 Reference genome](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001735.4/)
+
+
 ### Other useful links!
 [Link to Software Carpentry](https://swcarpentry.github.io/shell-novice/)
 
