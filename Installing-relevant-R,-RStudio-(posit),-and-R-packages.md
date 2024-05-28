@@ -19,6 +19,6 @@ BiocManager::install("clusterProfiler")
 BiocManager::install("pathview")
 BiocManager::install("enrichplot")
 
-install.packages(tidyverse)
-install.packages(pheatmap)
+install.packages("tidyverse")
+install.packages("pheatmap")
 ```
