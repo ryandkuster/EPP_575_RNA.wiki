@@ -1,10 +1,12 @@
-# Get base R
+# Before performing RNA-Seq exercises, you'll need the following software and packages on your device
+
+## Get base R
 https://mirrors.nics.utk.edu/cran/
 
-# Install RStudio Desktop (posit) from this link
+## Install RStudio Desktop (posit) from this link
 https://posit.co/downloads/
 
-# From an interactive R session or RStudio, install the following packages
+## From an interactive R session or RStudio, install the following packages
 
 ```
 if (!requireNamespace("BiocManager", quietly = TRUE))
