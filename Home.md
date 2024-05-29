@@ -39,4 +39,4 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 
 [[Requesting resources with salloc]]
 
-[[Most Commonly Used Commands]].
+[[Most Commonly Used Commands]]
