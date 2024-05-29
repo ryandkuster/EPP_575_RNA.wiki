@@ -10,6 +10,7 @@ A BAM Index file, or BAI for short, is an external table of contents for its res
 mkdir 04_igv
 cd 04_igv
 ln -s ../03_mapping_star/Col_*h_rep1.Aligned.sortedByCoord.out.bam .
+ln /lustre/isaac/proj/UTK0298/data/reference/GCA_000001735.2_TAIR10.1_genomic.fna .
 ln /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
 ```
 
