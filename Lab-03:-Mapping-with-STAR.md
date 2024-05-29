@@ -40,6 +40,7 @@ STAR \
 --genomeDir ./Star_index \
 --genomeFastaFiles ./Star_index/GCA_000001735.2_TAIR10.1_genomic.fna \
 --runThreadN 4 \
+--genomeSAindexNbases 12 \
 --sjdbGTFfile ./Star_index/genomic_modified.gff \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 149
@@ -51,6 +52,8 @@ STAR \
 --genomeFastaFiles: /path/to/FASTA_file. Multiple reference sequences (chromosomes) are allowed for each fasta file.
 
 --runThreadN: number of threads (depends on available cores on the server node.)
+
+--genomeSAindexNbases: "length (bases) of the SA pre-indexing string. Typically between 10 and 15. Longer strings will use much more memory, but allow faster searches. For small genomes, the parameter –genomeSAindexNbases must be scaled down to min(14, log2(GenomeLength)/2 - 1)." - STAR manual
 
 --sjdbGTFfile: /path/to/GTF_file (path to annotation file) STAR can be run without annotations but is not recommended.
 
