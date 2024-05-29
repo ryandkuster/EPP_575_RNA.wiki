@@ -39,7 +39,7 @@ STAR \
 --runMode genomeGenerate \
 --genomeDir ./Star_index \
 --genomeFastaFiles ./Star_index/GCA_000001735.2_TAIR10.1_genomic.fna \
---runThreadN 1 \
+--runThreadN 4 \
 --sjdbGTFfile ./Star_index/genomic.gff \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 149
@@ -68,7 +68,7 @@ In general, for --sjdbGTFfile files STAR only processes lines which have --sjdbG
 STAR \
  --genomeDir ./Star_index \
  --readFilesIn ./cut_SRR17062759_1.fastq.gz ./cut_SRR17062759_2.fastq.gz \
- --runThreadN 1 \
+ --runThreadN 4 \
  --readFilesCommand zcat \
  --outFileNamePrefix ./SRR17062759. \
  --limitBAMsortRAM 13905678955 \
