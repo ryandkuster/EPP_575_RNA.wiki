@@ -41,4 +41,22 @@ cd /lustre/isaac/proj/UTK0298/analysis
 
 ```
 mkdir <your_username>
+cd <your_username>
+```
+
+```
+mkdir 01_tour
+```
+
+Now create a shell script called `salloc.sh` with the following content:
+```
+#!/bin/bash
+
+salloc --account isaac-utk0298 \
+       --partition=short \
+       --qos=short \
+       --nodes=1 \
+       --ntasks=10 \
+       --mem=5G \
+       --time=0-03:00:00
 ```
