@@ -8,7 +8,7 @@ To confirm, run:
 ls /lustre/isaac/proj/UTK0298/data/raw
 ```
 
-You should see a metadata.txt file and 12 gzipped fastq files. Does that mean we have 12 samples?
+❓ You should see a metadata.txt file and 12 gzipped fastq files. Does that mean we have 12 samples?
 
 <details>
   <summary>Answer</summary>
