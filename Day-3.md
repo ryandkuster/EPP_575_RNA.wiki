@@ -4,8 +4,8 @@
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
-|9:00    |                           |                                    |              |
-|9:10    |                           |                                    |              |
+|9:00    |catch up                   |                                    |              |
+|9:10    |introduce dataset          |                                    |Ryan          |
 |9:20    |                           |                                    |              |
 |9:30    |                           |                                    |              |
 |9:40    |                           |                                    |              |
