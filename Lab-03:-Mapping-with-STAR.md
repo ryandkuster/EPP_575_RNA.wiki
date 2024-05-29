@@ -33,7 +33,7 @@ cd ..
 
 ### 2. Generation of Index Files: Input files (Reference Genome, FASTA) and (Annotation, GFF)
 
-(~7 minutes to run)
+(~3 minutes to run)
 ```
 STAR \
 --runMode genomeGenerate \
@@ -71,7 +71,6 @@ STAR \
  --runThreadN 4 \
  --readFilesCommand zcat \
  --outFileNamePrefix ./SRR17062759. \
- --limitBAMsortRAM 13905678955 \
  --outSAMtype BAM SortedByCoordinate
 ```
 --genomeDir: /path/to/genome_indices_directory
