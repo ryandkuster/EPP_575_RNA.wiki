@@ -13,12 +13,12 @@
 <details>
   <summary>Labs : Command Line</summary>
   <ul>
-    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/01-Introducting-the-Shell">Introducing the Shell</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/01-Introducting-the-Shell">01 - Introducing the Shell</a></li>
   </ul>
 </details>
 <details>
   <summary>Labs : RNA-Seq</summary>
   <ul>
-    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Lab-03:-Mapping-with-STAR">Mapping with STAR</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Lab-03:-Mapping-with-STAR">03 - Mapping with STAR</a></li>
   </ul>
 </details>
