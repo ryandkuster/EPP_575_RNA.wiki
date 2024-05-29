@@ -56,7 +56,33 @@ salloc --account isaac-utk0298 \
        --partition=short \
        --qos=short \
        --nodes=1 \
-       --ntasks=10 \
+       --ntasks=4 \
        --mem=5G \
-       --time=0-03:00:00
+       --time=0-02:30:00
 ```
+
+Save it, then run the bash script:
+```
+bash request_salloc.sh
+```
+
+Standard out will display output in the following form:
+```
+salloc: Pending job allocation 1562131
+salloc: job <number> queued and waiting for resources
+salloc: job <number> has been allocated resources
+salloc: Granted job allocation <number>
+salloc: Waiting for resource configuration
+salloc: Nodes <nodeid> are ready for job
+```
+
+Congratulations, your node is now ready for an interactive session!
+
+To interact with your node:
+```
+ssh <nodeid>
+```
+
+Your shell prompt should no longer read `login1` or `login2`, and should now show your node name. You are also automatically in your home directory, so be sure to change to where you'd like to be.
+
+To leave the shell, simply type the command `exit` and hit enter.
