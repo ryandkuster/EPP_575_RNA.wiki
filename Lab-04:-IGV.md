@@ -15,12 +15,13 @@ ln /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
 ```
 
 
-To index our bam files, run the following command:
+To index our bam files and reference, run the following command:
 
 ```
 module load samtools/1.16.1-gcc
 samtools index Col_0h_rep1.Aligned.sortedByCoord.out.bam
 samtools index Col_3h_rep1.Aligned.sortedByCoord.out.bam
+samtools faidx GCA_000001735.2_TAIR10.1_genomic.fna
 ```
 
 This process takes only a minute. You will only get a message if there are any errors, so the job will simply stop running if everything runs smoothly.
