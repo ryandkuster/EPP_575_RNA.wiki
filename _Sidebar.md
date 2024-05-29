@@ -20,6 +20,8 @@
 <details>
   <summary>Labs : RNA-Seq</summary>
   <ul>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Lab-02:-QC">02 - QC</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Lab-02:-QC">02 - QC</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Lab-03:-Mapping-with-STAR">03 - Mapping with STAR</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Lab-04:-IGV">04 - IGV</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Lab-05:-Read-Counting">05 - Read Counting</a></li>
