@@ -63,14 +63,14 @@ In general, for --sjdbGTFfile files STAR only processes lines which have --sjdbG
 
 ### 3. Mapping Reads to Reference Genome
 
- (~25 minutes to run)
+ (~15 minutes to run)
 ```
 STAR \
  --genomeDir ./Star_index \
- --readFilesIn ./cut_SRR17062759_1.fastq.gz ./cut_SRR17062759_2.fastq.gz \
+ --readFilesIn ./Col_0h_rep1_1.fastq.gz ./Col_0h_rep1_2.fastq.gz \
  --runThreadN 4 \
  --readFilesCommand zcat \
- --outFileNamePrefix ./SRR17062759. \
+ --outFileNamePrefix ./Col_0h_rep1. \
  --outSAMtype BAM SortedByCoordinate
 ```
 --genomeDir: /path/to/genome_indices_directory
@@ -90,17 +90,16 @@ STAR \
 
 The BAM alignment file is binary in nature and is not readable by humans. Convert the BAM file to SAM file (human readable form) by  using SAMTOOLS:
 
-`samtools view -h SRR17062759.Aligned.sortedByCoord.out.bam > SRR17062759.Aligned.sortedByCoord.out.sam`
+`samtools view -h Col_0h_rep1.Aligned.sortedByCoord.out.bam > Col_0h_rep1.Aligned.sortedByCoord.out.sam`
 
 ## **Running STAR in a loop**
 
 Useful when multiple RNA-seq data needs to be run.
 
 ```
-for R1 in /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut*_1.fastq.gz; do
-  R2=`sed 's/_1/_2/' <(echo $R1)`
+for R1 in *_1.fastq.gz; do
+  R2=$( sed 's/_1/_2/' <(echo $R1) )
   BASE=$( basename $R1 | sed 's/_1.fastq.gz//g')
-  BASE=`sed 's/cut_//' <(echo $BASE)`
 
   STAR \
     --genomeDir ./Star_index \
@@ -108,9 +107,8 @@ for R1 in /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut
     --runThreadN 2 \
     --readFilesCommand zcat \
     --outFileNamePrefix ${BASE}. \
-    --limitBAMsortRAM 13905678955 \
     --outSAMtype BAM SortedByCoordinate
 done
 ```
 
-The BAM output can be viewed graphically using [IGV (Integrative Genomics Viewer)](https://software.broadinstitute.org/software/igv/)
+In the next lab, the BAM output can be viewed graphically using [IGV (Integrative Genomics Viewer)](https://software.broadinstitute.org/software/igv/)
