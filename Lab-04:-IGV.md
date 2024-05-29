@@ -40,8 +40,9 @@ cd ~/Downloads
 Once you are within your Downloads folder, run the following commands:
 
 ```
-scp -r <your_username>@dtn1.isaac.ag.utk.edu:/lustre/isaac/proj/UTK0298/analysis/<your_username>/04_igv .
+scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/analysis/<your_username>/04_igv .
 ```
+⚠️ note that here we're using one of the `data transfer nodes` (dtn1) to transfer our files. This is required for scp copying data to and from ISAAC-NG.
 
 # Step 4: Load Data Onto IGV
 
