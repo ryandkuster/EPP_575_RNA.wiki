@@ -14,7 +14,7 @@
   <summary>Labs : Command Line</summary>
   <ul>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/01-Introducting-the-Shell">01 - Introducing the Shell</a></li>
-    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/01-Introducting-the-Shell">01 - Introducing the Shell</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/02-Navigating-Files-and-Directories">02 - Navigating Files and Directories</a></li>
   </ul>
 </details>
 <details>
