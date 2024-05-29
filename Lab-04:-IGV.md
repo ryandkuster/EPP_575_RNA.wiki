@@ -61,6 +61,11 @@ Go to _Tracks > Local File ..._ and select one or more BAM (and .bai) files to l
 
 To zoom into a chromosome, you can use the zoom slider on the top right corner of IGV, the `+` or `-` keys on your computer, or click and drag on the genome ruler to select an area of interest.
 
+You can also search for specific regions, for example, to search for NLP7 expression, you can search in this window:
+```
+CP002687.1:12472745-12490832
+```
+
 ## Saving and Loading Sessions
 
 To save your current IGV session, which will include all alignment and annotation files loaded, go to _Session > Save ..._. To load it, simply go to _Session > Local File..._ and select that session.
