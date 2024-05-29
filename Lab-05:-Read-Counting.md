@@ -47,9 +47,10 @@ mkdir 05_count_htseq
 cd 05_count_htseq
 ```
 
-Link the bam file from your previous STAR mapping results.
+Link the bam file from your previous STAR mapping results along with the gff file.
 ```
-ln -s ../03_mapping_star/SRR17062759.Aligned.sortedByCoord.out.bam .
+ln -s ../03_mapping_star/Col_0h_rep1.Aligned.sortedByCoord.out.bam .
+ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic.gff .
 ```
 
 
@@ -62,11 +63,13 @@ htseq-count \
   --stranded=no \
   --type=gene \
   --idattr=ID \
-  SRR17062759.Aligned.sortedByCoord.out.bam \
-  /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.gene_exons.gff3 \
-  > SRR17062759.counts.txt \
-  2> SRR17062759.out
+  Col_0h_rep1.Aligned.sortedByCoord.out.bam \
+  genomic.gff \
+  > Col_0h_rep1.counts.txt \
+  2> Col_0h_rep1.out
 ```
+
+--stranded is an important parameter and it will depend on the library preparation method for your sample. Typically, this is "no", but always know for sure!
 
 ## Appendix
 
@@ -85,7 +88,7 @@ BASE=$( basename ${i%%.Aligned.sortedByCoord.out.bam} )
     --type=gene \
     --idattr=ID \
     $i \
-    /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.gene_exons.gff3 \
+    genomic.gff \
     > ${BASE}.counts.txt \
     2> ${BASE}.out
 done
