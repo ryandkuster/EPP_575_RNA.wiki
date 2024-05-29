@@ -6,16 +6,6 @@
 
 ## Quality assessment of read files
 
-All raw data will be located in `/pickett_shared/teaching/RNASeq_workshop/raw_data/reads`.
-
-To confirm, run:
-
-```
-ls /pickett_shared/teaching/RNASeq_workshop/raw_data/reads
-```
-
-You should see 8 files. Does that mean we have 8 samples?
-
 ### Symbolic links
 
 These files are big, and copying each file will use up too much memory for our system. Rather than copying files to your directory, I recommend creating a symbolic link.
