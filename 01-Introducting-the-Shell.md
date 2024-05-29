@@ -2,17 +2,17 @@
 
 ## A quick introduction to the workshop along with many things Linux / Shell / Computational
 
-Feel free to follow along with the lecture slides at [this link](https://docs.google.com/presentation/d/1ExsgpX8hdpZwDh-WQslwdyuU4HJWruKX0pmedH5lCM0/edit?usp=share_link).
+Feel free to follow along with the lecture slides at [this link]().
 
-[Link to pdf of the presentation](https://github.com/statonlab/CLI_workshop/blob/main/images/Command_Line_Workshop_Day_1.pdf)
+[Link to pdf of the presentation]()
 
 ## Logging in to ISAAC-NG:
 
-If you haven't already, please be sure to follow the instructions on [Getting started with UTIA Computing Resources](https://github.com/statonlab/CLI_workshop/wiki/Getting-started-with-UTIA-Computing-Resources).
+If you haven't already, please be sure to follow the instructions on [Getting started with UTIA Computing Resources](https://github.com/ryandkuster/EPP_575_RNA/wiki/Getting-started-with-UTIA-Computing-Resources).
 
 From your terminal, use the command *ssh* to connect to the Sphinx server:
 ```
-ssh <your_netid>@sphinx.ag.utk.edu
+ssh <your_netid>@isaac.utk.edu
 ```
 
 *note*: whenever you see the "<word>" syntax, it's implied that you'll type something in place of "<word>", in this case, just your netid with no "<>" characters (e.g.; for <your_netid>@sphinx.ag.utk.edu, one might type jdoe@sphinx.ag.utk.edu).
