@@ -3,13 +3,13 @@
 
 # Counting Reads
 
-Today we'll use the program **featureCounts** to count the number of reads mapped to individual genes in our reference genome.
+Today we'll use the program [featureCounts](https://subread.sourceforge.net/featureCounts.html) to count the number of reads mapped to individual genes in our reference genome.
 
 # Using featureCounts
 
 ## Steps
 
-### Prepare a counts directory
+### 1. Prepare a counts directory
 
 Change to your analysis directory and run the following:
 
@@ -18,16 +18,59 @@ mkdir 05_count
 cd 05_count
 ```
 
-Link the bam file from your previous STAR mapping results along with the gff file.
+### 2. Link the bam file from your previous STAR mapping results along with the gff file.
 ```
 ln -s ../03_mapping_star/Col_0h_rep1.Aligned.sortedByCoord.out.bam .
 ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
 ```
 
+### 3. Load and run featureCounts
 ```
 module load anaconda3/2023.09
 conda activate /lustre/isaac/proj/UTK0298/conda/htseq
 ```
+
+```
+featureCounts \
+    -p \
+    -s 2 \
+    -T 4 \
+    -t gene \
+    -g ID \
+    -F GTF \
+    -a genomic_modified.gff \
+    -o Col_0h_rep1.counts.txt \
+    Col_0h_rep1.Aligned.sortedByCoord.out.bam
+```
+
+### 4. Count all samples from STAR
+
+
+```
+ln -s ../03_mapping_star/*.bam .
+```
+
+```
+for i in *bam ; do
+BASE=$( basename ${i%%.Aligned.sortedByCoord.out.bam} )
+featureCounts \
+    -p \
+    -s 2 \
+    -T 4 \
+    -t gene \
+    -g ID \
+    -F GTF \
+    -a genomic_modified.gff \
+    -o Col_0h_rep1.counts.txt \
+    Col_0h_rep1.Aligned.sortedByCoord.out.bam
+done
+```
+
+
+
+
+
+
 
 # Using HTSeq (completely optional)
 
@@ -77,25 +120,6 @@ htseq-count \
 
 --stranded is an important parameter and it will depend on the library preparation method for your sample. Typically, this is "no", but always check the publication and raw data experimental documentation. In the case of our CPK28 study, the tool Salmon was used to detect that the library is "ISR", meaning "inward" pointing reads, "stranded", and "reverse" (meaning the forward read comes from the reverse strand). However, the formatting of the gff prevents us from using strandedness with the htseq.
 
-## Appendix
+## OPTIONAL: HTSeq
 
 Scale up to perform counts on all samples:
-
-```
-ln -s ../03_mapping_star/*bam .
-
-for i in *bam ; do
-BASE=$( basename ${i%%.Aligned.sortedByCoord.out.bam} )
-
-  htseq-count \
-    --format=bam \
-    --order=pos \
-    --stranded=yes \
-    --type=gene \
-    --idattr=ID \
-    $i \
-    genomic.gff \
-    > ${BASE}.counts.txt \
-    2> ${BASE}.out
-done
-```
