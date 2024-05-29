@@ -60,7 +60,7 @@ ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
 htseq-count \
   --format=bam \
   --order=pos \
-  --stranded=no \
+  --stranded=yes \
   --type=gene \
   --idattr=ID \
   Col_0h_rep1.Aligned.sortedByCoord.out.bam \
@@ -69,7 +69,7 @@ htseq-count \
   2> Col_0h_rep1.out
 ```
 
---stranded is an important parameter and it will depend on the library preparation method for your sample. Typically, this is "no", but always know for sure!
+--stranded is an important parameter and it will depend on the library preparation method for your sample. Typically, this is "no", but always check the publication and raw data experimental documentation. In the case of our CPK28 study, the tool Salmon was used to detect that the library is "ISR", meaning "inward" pointing reads, "stranded", and "reverse" (meaning the forward read comes from the reverse strand).
 
 ## Appendix
 
@@ -84,7 +84,7 @@ BASE=$( basename ${i%%.Aligned.sortedByCoord.out.bam} )
   htseq-count \
     --format=bam \
     --order=pos \
-    --stranded=no \
+    --stranded=yes \
     --type=gene \
     --idattr=ID \
     $i \
