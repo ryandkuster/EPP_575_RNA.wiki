@@ -114,4 +114,44 @@ for R1 in *_1.fastq.gz; do
 done
 ```
 
+## Scaling up to sbatch scripting
+
+So far, we've been relying on an interactive version of the server using `salloc`. This is a great way to interact with smaller datasets and get used to working with HPC environments. Ideally, larger jobs will be run using what is known as an `sbatch` script. For example, if you create a file called `03_run_star_map_loop.sbatch` with the following content:
+
+```
+#!/bin/bash
+#SBATCH -J starloop
+#SBATCH --account isaac-utk0298
+#SBATCH --partition=campus
+#SBATCH --qos=campus
+#SBATCH --time 0-05:00:00
+#SBATCH --nodes=1
+#SBATCH --mem=5G
+#SBATCH --ntasks-per-node=4
+
+module load star/2.7.6a
+
+for R1 in *_1.fastq.gz; do
+  R2=$( sed 's/_1/_2/' <(echo $R1) )
+  BASE=$( basename $R1 | sed 's/_1.fastq.gz//g')
+
+  STAR \
+    --genomeDir ./Star_index \
+    --readFilesIn $R1 $R2 \
+    --runThreadN 4 \
+    --readFilesCommand zcat \
+    --outFileNamePrefix ${BASE}. \
+    --outSAMtype BAM SortedByCoordinate
+done
+```
+
+To request for this script to run, you invoke the script as follows:
+```
+sbatch 03_run_star_map_loop.sbatch
+```
+
+To find out more about sbatch on ISAAC-NG, see the OIT help pages on [running jobs](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/running-jobs-new-cluster-kpb/), particularly the `SBATCH Flags` and `Submitting Jobs with Slurm` topics.
+
+
+
 In the next lab, the BAM output can be viewed graphically using [IGV (Integrative Genomics Viewer)](https://software.broadinstitute.org/software/igv/)
