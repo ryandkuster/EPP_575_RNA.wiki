@@ -51,11 +51,11 @@ scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/analysis/<y
 
 ## Loading a Genome Sequence
 
-IGV allows you to load a new genome onto IGV: go to _Genomes > Local File ..._, and select your genome Fasta file of interest. In this lab, because we are using the TAIR 10 genome assembly, we do not have to load our genome; scroll down the list of default genomes, and select _A. thaliana (TAIR 10)_.
+IGV allows you to load a new genome onto IGV: go to _Genomes > Local File ..._, and select your genome Fasta file and .fai files used as the reference.
 
 ## Loading BAM Files and Genome Annotation
 
-Go to _Tracks > Local File ..._ and select one or more BAM files to load onto IGV. This will add two tracks for each BAM file - a Coverage track that shows how many reads, in total, cover a given base in the genome, and an Alignment track that shows each read in relation to the reference genome.
+Go to _Tracks > Local File ..._ and select one or more BAM (and .bai) files to load onto IGV. This will add two tracks for each BAM file - a Coverage track that shows how many reads, in total, cover a given base in the genome, and an Alignment track that shows each read in relation to the reference genome.
 
 ## Navigating IGV
 
