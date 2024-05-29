@@ -119,7 +119,3 @@ htseq-count \
 ```
 
 --stranded is an important parameter and it will depend on the library preparation method for your sample. Typically, this is "no", but always check the publication and raw data experimental documentation. In the case of our CPK28 study, the tool Salmon was used to detect that the library is "ISR", meaning "inward" pointing reads, "stranded", and "reverse" (meaning the forward read comes from the reverse strand). However, the formatting of the gff prevents us from using strandedness with the htseq.
-
-## OPTIONAL: HTSeq
-
-Scale up to perform counts on all samples:
