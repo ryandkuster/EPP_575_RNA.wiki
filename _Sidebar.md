@@ -17,7 +17,7 @@
   </ul>
 </details>
 <details>
-  <summary>Labs : Command Line</summary>
+  <summary>Labs : RNA-Seq</summary>
   <ul>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/Lab-03:-Mapping-with-STAR">Mapping with STAR</a></li>
   </ul>
