@@ -40,7 +40,7 @@ STAR \
 --genomeDir ./Star_index \
 --genomeFastaFiles ./Star_index/GCA_000001735.2_TAIR10.1_genomic.fna \
 --runThreadN 4 \
---sjdbGTFfile ./Star_index/genomic.gff \
+--sjdbGTFfile ./Star_index/genomic_modified.gff \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 149
 ```
