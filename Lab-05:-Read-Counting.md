@@ -1,5 +1,4 @@
-module load anaconda3/2023.09
-conda 
+
 
 
 # Counting Reads
@@ -25,7 +24,8 @@ HTSeq allows for highly customizable count approaches for many data types. Depen
 ## 1. Load HTSeq using spack
 
 ```
-spack load py-htseq@0.11.2%gcc@8.4.1
+module load anaconda3/2023.09
+conda activate /lustre/isaac/proj/UTK0298/conda/htseq
 ```
 
 Make sure htseq-count is functional
