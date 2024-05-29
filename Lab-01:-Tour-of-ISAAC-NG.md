@@ -1,1 +1,1 @@
-# Lab 01: tour of ISAAC-NG
+# Lab 01: Tour of ISAAC-NG
