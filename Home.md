@@ -37,4 +37,6 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 ### Other useful links!
 [Link to Software Carpentry](https://swcarpentry.github.io/shell-novice/)
 
+[[Requesting resources with salloc]]
+
 Here is a non-exhaustive list of [[Most Commonly Used Commands]].
