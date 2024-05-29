@@ -50,7 +50,7 @@ cd 05_count_htseq
 Link the bam file from your previous STAR mapping results along with the gff file.
 ```
 ln -s ../03_mapping_star/Col_0h_rep1.Aligned.sortedByCoord.out.bam .
-ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic.gff .
+ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
 ```
 
 
@@ -64,7 +64,7 @@ htseq-count \
   --type=gene \
   --idattr=ID \
   Col_0h_rep1.Aligned.sortedByCoord.out.bam \
-  genomic.gff \
+  genomic_modified.gff \
   > Col_0h_rep1.counts.txt \
   2> Col_0h_rep1.out
 ```
