@@ -5,8 +5,8 @@
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |catch up                   |                                    |              |
-|9:10    |introduce dataset          |                                    |Ryan          |
-|9:20    |                           |                                    |              |
+|9:10    |Introduce dataset          |                                    |Ryan          |
+|9:20    |                           |lab 01: tour of ISAAC-NG            |              |
 |9:30    |                           |                                    |              |
 |9:40    |                           |                                    |              |
 |9:50    |                           |                                    |              |
