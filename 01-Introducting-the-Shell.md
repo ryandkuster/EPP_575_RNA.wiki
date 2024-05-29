@@ -12,7 +12,7 @@ If you haven't already, please be sure to follow the instructions on [Getting st
 
 From your terminal, use the command *ssh* to connect to the Sphinx server:
 ```
-ssh <your_netid>@isaac.utk.edu
+ssh <your_netid>@login.isaac.utk.edu
 ```
 
 *note*: whenever you see the "<word>" syntax, it's implied that you'll type something in place of "<word>", in this case, just your netid with no "<>" characters (e.g.; for <your_netid>@sphinx.ag.utk.edu, one might type jdoe@sphinx.ag.utk.edu).
