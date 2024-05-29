@@ -3,7 +3,33 @@
 
 # Counting Reads
 
-Today we'll use the program **HTSeq** to count the number of reads mapped to individual genes in our reference genome.
+Today we'll use the program **featureCounts** to count the number of reads mapped to individual genes in our reference genome.
+
+# Using featureCounts
+
+## Steps
+
+### Prepare a counts directory
+
+Change to your analysis directory and run the following:
+
+```
+mkdir 05_count
+cd 05_count
+```
+
+Link the bam file from your previous STAR mapping results along with the gff file.
+```
+ln -s ../03_mapping_star/Col_0h_rep1.Aligned.sortedByCoord.out.bam .
+ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
+```
+
+```
+module load anaconda3/2023.09
+conda activate /lustre/isaac/proj/UTK0298/conda/htseq
+```
+
+# Using HTSeq (completely optional)
 
 Helpful links:
 - [HTSeq documentation](https://htseq.readthedocs.io/en/master/)
@@ -19,9 +45,9 @@ The general inputs for HTSeq are as follows:
 
 HTSeq allows for highly customizable count approaches for many data types. Depending on the library, you may need to adjust these arguments. If in doubt, read the docs.
 
-# Steps:
+## Steps:
 
-## 1. Load HTSeq using spack
+### Load HTSeq using conda
 
 ```
 module load anaconda3/2023.09
@@ -34,27 +60,7 @@ Make sure htseq-count is functional
 htseq-count --help
 ```
 
-
-
-## 2. Prepare a counts directory
-
-Change to your analysis directory and run the following:
-
-```
-# go to your personal analysis directory
-
-mkdir 05_count_htseq
-cd 05_count_htseq
-```
-
-Link the bam file from your previous STAR mapping results along with the gff file.
-```
-ln -s ../03_mapping_star/Col_0h_rep1.Aligned.sortedByCoord.out.bam .
-ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
-```
-
-
-## 3. Run HTseq 
+### Run HTseq 
 
 ```
 htseq-count \
