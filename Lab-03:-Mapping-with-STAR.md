@@ -23,11 +23,11 @@ module load star/2.7.6a
 ```
 mkdir 03_mapping_star
 cd 03_mapping_star
-ln -s /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut*.fastq.gz ./
+ln -s /lustre/isaac/proj/UTK0298/data/raw/*fastq.gz .
 
 mkdir Star_index
 cd Star_index
-ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/* ./
+ln -s /lustre/isaac/proj/UTK0298/data/reference/* .
 cd ..
 ```
 
@@ -38,9 +38,9 @@ cd ..
 STAR \
 --runMode genomeGenerate \
 --genomeDir ./Star_index \
---genomeFastaFiles ./Star_index/Athaliana_447_TAIR10.fa \
+--genomeFastaFiles ./Star_index/GCA_000001735.2_TAIR10.1_genomic.fna \
 --runThreadN 1 \
---sjdbGTFfile ./Star_index/Athaliana_447_Araport11.gene_exons.gff3 \
+--sjdbGTFfile ./Star_index/genomic.gff \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 149
 ```
