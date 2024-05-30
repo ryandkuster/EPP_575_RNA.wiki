@@ -22,3 +22,8 @@ BiocManager::install("enrichplot")
 install.packages("tidyverse")
 install.packages("pheatmap")
 ```
+
+It is recommended to check that these installs work by attempting to load each package using library(), for example:
+```
+library(DESeq2)
+```
