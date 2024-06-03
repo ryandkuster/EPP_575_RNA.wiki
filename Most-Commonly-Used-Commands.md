@@ -18,7 +18,7 @@ smem -k
 ## Storage management
 Compress a file.
 ```
-tar cvzf <filename.tar.gz> <filename.txt>
+tar cvzf <filename>.tar.gz <filename>
 ```
 Decompress a file.
 ```
@@ -37,6 +37,17 @@ Look at the first 5 fasta headers in a file.
 ```
 grep '>' <fasta_filename.fasta> | head -n 5
 ```
+
+Check the size of a file?
+```
+ls -lh
+```
+
+Check the size of a folder?
+```
+du –skh <folder>
+```
+
 ## Wildcards
 If you are using a wildcard to copy, delete, link, etc., multiple files, you can hit `tab` twice to double check which files that command will be run on.
 
