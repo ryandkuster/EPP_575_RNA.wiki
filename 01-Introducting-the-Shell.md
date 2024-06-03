@@ -6,16 +6,6 @@ Feel free to follow along with the lecture slides at [this link]().
 
 [Link to pdf of the presentation]()
 
-## Logging in to ISAAC-NG:
-
-If you haven't already, please be sure to follow the instructions on [Getting started with UTIA Computing Resources](https://github.com/ryandkuster/EPP_575_RNA/wiki/Getting-started-with-UTIA-Computing-Resources).
-
-From your terminal, use the command *ssh* to connect to the Sphinx server:
-```
-ssh <your_netid>@login.isaac.utk.edu
-```
-
-*note*: whenever you see the "<word>" syntax, it's implied that you'll type something in place of "<word>", in this case, just your netid with no "<>" characters (e.g.; for <your_netid>@sphinx.ag.utk.edu, one might type jdoe@sphinx.ag.utk.edu).
 
 ## Setting up your directory for this course
 
@@ -24,6 +14,7 @@ A few of these commands jump ahead a bit, but don't worry, we'll be going over a
 ```
 cd <directory of your choice>
 ```
+⚠️ *note*: whenever you see the "<word>" syntax, it's implied that you'll type something in place of "<word>", in this case, just your netid with no "<>" characters (e.g.; for <your_netid>@sphinx.ag.utk.edu, one might type jdoe@sphinx.ag.utk.edu).
 
 ...then download and unzip the dataset we'll be using for this workshop:
 
@@ -32,3 +23,11 @@ wget https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip
 unzip shell-lesson-data.zip 
 ```
 
+## Logging in to ISAAC-NG (optional, for now):
+
+If you haven't already, please be sure to follow the instructions on [Getting started with UTIA Computing Resources](https://github.com/ryandkuster/EPP_575_RNA/wiki/Getting-started-with-UTIA-Computing-Resources).
+
+From your terminal, use the command *ssh* to connect to the Sphinx server:
+```
+ssh <your_netid>@login.isaac.utk.edu
+```
