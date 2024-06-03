@@ -14,8 +14,8 @@
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |                           |                                    |              |
 |10:30   |[[03 Working with Files and Directories]]|[SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)|Allyson|
-|10:40   | File formats: fasta       |                                    |              |
-|10:50   |                           |                                    |              |
+|10:40   |                           |                                    |              |
+|10:50   | File formats: fasta       |                                    |              |
 |11:00   |[[04 Pipes and Filters]]   |[SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)|Beant|
-|11:10   | File formats: fastq       |                                    |              |
-|11:20   |                           |                                    |              |
+|11:10   |                           |                                    |              |
+|11:20   | File formats: fastq       |                                    |              |
