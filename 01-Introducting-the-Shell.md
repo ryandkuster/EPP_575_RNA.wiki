@@ -14,7 +14,7 @@ A few of these commands jump ahead a bit, but don't worry, we'll be going over a
 ```
 cd <directory of your choice>
 ```
-⚠️ *note*: whenever you see the "<word>" syntax, it's implied that you'll type something in place of "<word>", in this case, just your netid with no "<>" characters (e.g.; for <your_netid>@sphinx.ag.utk.edu, one might type jdoe@sphinx.ag.utk.edu).
+⚠️ Whenever you see the "<word>" syntax, it's implied that you'll type something in place of "<word>", in this case, you type the path where you want to save your practice exercises using no "<>" characters (e.g.; for <directory of your choice>, one might type /Users/janedoe or ~ or $HOME ). If you're unsure, just type `cd` and save the exercises in your home directory (they're not big).
 
 ...then download and unzip the dataset we'll be using for this workshop:
 
