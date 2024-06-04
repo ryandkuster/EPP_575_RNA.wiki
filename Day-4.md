@@ -5,17 +5,17 @@
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |                           |                                    |              |
-|9:10    |                           |                                    |              |
-|9:20    |                           |                                    |              |
-|9:30    |                           |                                    |              |
+|9:10    |Counting (HTSeq and featureCounts)|                             |Ryan          |
+|9:20    |Pseudoalignment with Salmon|                                    |Ryan          |
+|9:30    |                           |Lab 05: counting STAR               |Ryan          |
 |9:40    |                           |                                    |              |
-|9:50    |                           |                                    |              |
+|9:50    |Count normalization and analysis|                               |Ryan          |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |                           |                                    |              |
 |10:30   |                           |                                    |              |
-|10:40   |                           |                                    |              |
+|10:40   |                           |Lab 06: set up RStudio and packages |Meher         |
 |10:50   |                           |                                    |              |
-|11:00   |                           |                                    |              |
+|11:00   |                           |Lab 06: run DESeq2 and discuss results/plots)|              |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
