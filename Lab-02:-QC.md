@@ -8,7 +8,7 @@
 
 ### Symbolic links
 
-These files are big, and copying each file will use up too much memory for our system. Rather than copying files to your directory, I recommend creating a symbolic link.
+When multiplied by the number of students in the workshop, these files are big, and unnecessarily copying each file will use up too much storage space for our system. Rather than copying files to your directory, create a symbolic link.
 
 Navigate back to `/lustre/isaac/proj/UTK0298/analysis/<your_username>`.
 
