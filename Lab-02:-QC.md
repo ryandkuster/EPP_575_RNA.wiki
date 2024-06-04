@@ -53,7 +53,7 @@ scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/analysis/<y
 
 ## Challenge
 
-We have performed quality assessment on the forward read file for sample Col_0h_rep1. **Repeat this for the remaining read pair files.**
+We have performed quality assessment on a pair of read files for sample Col_0h_rep1. **Repeat this for another pair of files.**
 
 ## MultiQC
 
