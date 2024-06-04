@@ -28,6 +28,7 @@ ln -s /lustre/isaac/proj/UTK0298/data/raw/*fastq.gz .
 
 This creates a symbolic link to the fastq files; rather than creating a hard duplicate, this command creates a different type of file that points to the original file. Use `ls -lh` to see your current directory contents.
 
+## FastQC
 
 FastQC is can be loaded using the `module` command on ISAAC-NG with the following command:
 
