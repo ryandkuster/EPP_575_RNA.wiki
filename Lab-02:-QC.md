@@ -34,10 +34,10 @@ ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reads/SRR17062759_1.fast
 This creates a symbolic link to the file; rather than creating a hard duplicate, this command creates a different type of file that points to the original file.
 
 
-FastQC is not available by default on Sphinx; load it with the following command:
+FastQC is can be loaded using the `module` command on ISAAC-NG with the following command:
 
 ``` 
-spack load fastqc@0.11.9%gcc@8.4.1
+module load fastqc/0.11.9
 ```
 
 Test that fastqc loaded properly for you. What message pops up if you just run `fastqc`? How about `fastqc -h`?
