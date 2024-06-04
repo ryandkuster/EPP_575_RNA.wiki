@@ -61,10 +61,11 @@ We have performed quality assessment on the forward read file for sample SRR1706
 
 ## MultiQC
 
-Once you have both FastQC html files, we can run MultiQC to aggregate our results. Load it with the following command:
+Once you have both FastQC html files, we can run MultiQC to aggregate our results. Load it with the following commands:
 
 ```
-spack load py-multiqc@1.7%gcc@8.4.1
+module load anaconda3/2023.09
+conda activate /lustre/isaac/proj/UTK0298/conda/multiqc
 ```
 
 In the same directory you ran FastQC, run the following command:
