@@ -10,3 +10,8 @@
 3. Redirect a command’s output to a file.
 4. Explain what usually happens if a program or pipeline isn’t given any input to process.
 
+Okay so let's begin, we will start with directory - 
+```
+shell-lesson-data/exercise-data/alkanes 
+```
+
