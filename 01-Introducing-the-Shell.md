@@ -1,4 +1,4 @@
-# Introducting the Shell
+# Introducing the Shell
 
 ## A quick introduction to the workshop along with many things Linux / Shell / Computational
 
