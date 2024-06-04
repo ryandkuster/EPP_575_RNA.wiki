@@ -114,7 +114,7 @@ for R1 in *_1.fastq.gz; do
 done
 ```
 
-## Scaling up to sbatch scripting
+## Scaling up to sbatch scripting (optional)
 
 So far, we've been relying on an interactive version of the server using `salloc`. This is a great way to interact with smaller datasets and get used to working with HPC environments. Ideally, larger jobs will be run using what is known as an `sbatch` script. For example, if you create a file called `03_run_star_map_loop.sbatch` with the following content:
 
