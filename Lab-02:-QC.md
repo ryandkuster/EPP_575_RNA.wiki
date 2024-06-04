@@ -49,11 +49,11 @@ This creates an HTML file that is unable to be viewed on Terminal. Using the `sc
 ```
 scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/analysis/<your_username>/02_fastqc/fastqc_output/*html .
 ```
-⚠️ If you're on a mac, you may need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
+⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
 
 ## Challenge
 
-We have performed quality assessment on the forward read file for sample SRR17062759. **Repeat this for the reverse read pair file.**
+We have performed quality assessment on the forward read file for sample Col_0h_rep1. **Repeat this for the remaining read pair files.**
 
 ## MultiQC
 
@@ -72,5 +72,5 @@ multiqc ./fastqc_output
 
 What is the importance of the `.` in this command?
 
-Once it has finished running, you will have a file in your `01_fastqc` directory named `multiqc_report.html`. This is the default file name of every run of MultiQC.
+Once it has finished running, you will have a file in your `01_fastqc` directory named `multiqc_report.html`. This is the default file name of every run of MultiQC. If time permits, `scp` the multiqc report to your desktop and open it up.
 
