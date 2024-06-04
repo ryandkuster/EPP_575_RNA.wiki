@@ -44,7 +44,7 @@ mkdir fastqc_output
 fastqc -o fastqc_output -t 2 Col_0h_rep1_1.fastq.gz Col_0h_rep1_2.fastq.gz
 ```
 
-This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command, copy this file to your personal computer to open the HTML file for viewing. (Hint: you may need to use `pwd` to find the path to your file)
+This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command from your own device, copy this file to your personal computer to open the HTML file for viewing. (Hint: you may need to use `pwd` to find the path to your file)
 
 ```
 scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/analysis/<your_username>/02_fastqc/fastqc_output/*html .
