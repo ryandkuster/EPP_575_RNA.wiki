@@ -10,28 +10,23 @@
 
 These files are big, and copying each file will use up too much memory for our system. Rather than copying files to your directory, I recommend creating a symbolic link.
 
-Navigate to `/pickett_shared/teaching/RNASeq_workshop/analysis`, and create a directory with your UTK user name; this is where you will store your output files. 
-
-```
-mkdir <your_username>
-cd <your_username>
-```
+Navigate back to `/lustre/isaac/proj/UTK0298/analysis/<your_username>`.
 
 Within this directory, create a sub-directory to hold the first step of our analysis:
 
 ```
-mkdir 01_fastqc
-cd 01_fastqc
+mkdir 02_fastqc
+cd 02_fastqc
 ```
 
 
 Now, run the command:
 
 ```
-ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reads/SRR17062759_1.fastq.gz ./
+ln -s /lustre/isaac/proj/UTK0298/data/raw/*fastq.gz .
 ```
 
-This creates a symbolic link to the file; rather than creating a hard duplicate, this command creates a different type of file that points to the original file.
+This creates a symbolic link to the fastq files; rather than creating a hard duplicate, this command creates a different type of file that points to the original file. Use `ls -lh` to see your current directory contents.
 
 
 FastQC is can be loaded using the `module` command on ISAAC-NG with the following command:
@@ -46,14 +41,15 @@ To run fastqc on your data, run the following:
 
 ```
 mkdir fastqc_output
-fastqc -o fastqc_output ./SRR17062759_1.fastq.gz
+fastqc -o fastqc_output -t 2 Col_0h_rep1_1.fastq.gz Col_0h_rep1_2.fastq.gz
 ```
 
-This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command, copy this file to your personal computer to open the HTML file for viewing.
+This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command, copy this file to your personal computer to open the HTML file for viewing. (Hint: you may need to use `pwd` to find the path to your file)
 
 ```
-scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/analysis/<your_username>/01_fastqc/fastqc_output/*html .
+scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/analysis/<your_username>/02_fastqc/fastqc_output/*html .
 ```
+⚠️ If you're on a mac, you may need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
 
 ## Challenge
 
