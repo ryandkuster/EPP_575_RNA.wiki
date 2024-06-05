@@ -7,7 +7,7 @@ In this lesson, we will learn about creating and moving files and directories, u
 Let's see where we are and what we already have. Use `pwd` to check the current directory. Navigate to the `writing` directory (subdirectory of `exercise-data`) if not already there.
 
 ```
-cd Desktop/shell-lesson-data/exercise-data/writing
+cd shell-lesson-data/exercise-data/writing
 ```
 
 Let's create a new directory called `thesis` using the `mkdir` command ('make directory'):
@@ -37,7 +37,7 @@ nano draft.txt
 
 Write the following lines of text in `draft.txt`:
 ```
-It's not "publish or perish" any more,
+It's not "publish or perish" anymore,
 it's "share and thrive".
 ```
 To save changes, press Ctrl+O+Return. To quit `nano`, press Ctrl+X. 
