@@ -105,3 +105,44 @@ Output -
 
 
 ***
+
+## Filtering output
+
+Next we’ll use the `sort` command to sort the contents of the `lengths.txt` file. But first we’ll do an exercise to learn a little about the sort command. Go back up one directory where file `numbers.txt` exists.
+```
+cd ..
+```
+and list files here -
+```
+ls
+```
+Output - 
+```
+alkanes		animal-counts	creatures	numbers.txt	writing
+```
+Let's 'concatenate' the contents of `numbers.txt` file -
+```
+cat numbers.txt
+```
+If we run `sort numbers.txt`, the output is -
+```
+sort numbers.txt
+```
+Output -
+```
+10
+19
+2
+22
+6
+```
+QUESTION - Can you guess what happened here?
+
+Now, if we run `sort -n numbers.txt`, then output looks like -
+```
+2
+6
+10
+19
+22
+```
