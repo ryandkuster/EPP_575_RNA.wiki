@@ -22,4 +22,4 @@
 |11:10   |                           |                                    |              |
 |11:20   | File formats: fastq       |                                    |              |
 
-# Day 1 Assignment:
+## Day 1 Assignment:
