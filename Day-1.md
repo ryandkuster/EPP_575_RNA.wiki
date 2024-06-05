@@ -29,4 +29,4 @@ Send the following to rkuster@utk.edu by the end of the day. If you have encount
 
 Send a screenshot from the [OIT HPSC account request page](https://portal.acf.utk.edu/user_requests/new_user/netid/) showing that you’ve successfully created a Linux account. This may say netid is already in use, meaning the request has gone through.
 
-From the `EPP_575_RNA/data/practice_data/` directory, get the length (number of lines) for each of the subset files. Write this output to a file called subset_lengths.txt. Simply provide the command that would achieve this.
+From the `EPP_575_RNA/data/practice_data` directory, get the length (number of lines) for each of the subset files. Write this output to a file called subset_lengths.txt. Simply provide the command that would achieve this.
