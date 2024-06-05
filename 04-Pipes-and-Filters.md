@@ -282,9 +282,10 @@ bear
 :question: The `uniq` command filters out adjacent matching lines in a file. How could you extend this pipeline (using `uniq` and another command) to find out what animals the file contains (without any duplicates in their names)?
 
 Okay, so this is the time to apply our fresh skills on some real world biological data. Please download this [gff3](https://github.com/ryandkuster/EPP_575_RNA/blob/main/data/practice_data/Qalba_4.3.0.HapA.genes.Chr01.gff3) (click on 'Download Raw File' button on the right) which contains the annotation information for white oak chromosome 1. Try to answer some of the questions below -
-1. How many mRNA are present in white oak chr 1?
-2. How many exons are present in white oak chr 1?
-3. How many introns are present in white oak chr 1?
+1. How many lines are there in this annotation file?
+2. What different genomic intervals are annotated in this file?
+3. How many mRNA, exons, and introns are present in white oak chr 1?
+4. If you'd want to check if this file really just contains Chr 01 and not any other Chr, how can you do that?
 
 
 ***
