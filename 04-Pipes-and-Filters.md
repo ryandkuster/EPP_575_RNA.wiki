@@ -281,4 +281,25 @@ bear
 
 :question: The `uniq` command filters out adjacent matching lines in a file. How could you extend this pipeline (using `uniq` and another command) to find out what animals the file contains (without any duplicates in their names)?
 
+Okay, so this is the time to apply our fresh skills on some real world biological data. Please download this [gff3](https://github.com/ryandkuster/EPP_575_RNA/blob/main/data/practice_data/Qalba_4.3.0.HapA.genes.Chr01.gff3) which contains the annotation information for white oak chromosome 1. Try to answer some of the questions below -
+1. How many mRNA are present in white oak chr 1?
+2. How many exons are present in white oak chr 1?
+3. How many introns are present in white oak chr 1?
 
+
+***
+
+## FASTQ FORMAT
+
+```
+@SEQ_ID
+GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
++
+!''*((((***+))%%%++)(%%%%).1***-+*''))**55CCF>>>>>>CCCCCCC65
+```
+
+A FASTQ file has four line-separated fields per sequence:
+* Field 1 begins with a '@' character and is followed by a sequence identifier and an optional description.
+* Field 2 is the raw sequence letters.
+* Field 3 begins with a '+' character and is optionally followed by the same sequence identifier (and any description) again.
+* Field 4 encodes the quality values for the sequence in Field 2, and must contain the same number of symbols as letters in the sequence.
