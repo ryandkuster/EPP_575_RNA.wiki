@@ -15,8 +15,8 @@
   <ul>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/01-Introducting-the-Shell">01 - Introducing the Shell</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/02-Navigating-Files-and-Directories">02 - Navigating Files and Directories</a></li>
-    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters">04 - Pipes and Filters</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/03-Working-with-Files-and-Directories">03 - Working with Files and Directories</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters">04 - Pipes and Filters</a></li>
   </ul>
 </details>
 <details>
