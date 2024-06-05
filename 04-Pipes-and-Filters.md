@@ -258,7 +258,7 @@ We can then send that output through another pipe, to `head`, so that the full p
 wc -l *.pdb | sort -n | head -n 1
 ```
 
-:question: In our current directory, how can we find the files which have the least number of lines. How can we do that? (Use pipes)
+:question: In our current directory, how can we find the files which have the least number of lines. Try using pipes to get to the answer.
 
 Now, let's back up one directory work with the file `shell-lesson-data/exercise-data/animal-counts/animals.csv`
 
