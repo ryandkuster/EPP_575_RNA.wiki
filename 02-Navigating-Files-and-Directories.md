@@ -45,15 +45,15 @@ You can use `ls` to print a directory's contents without toggling into it. Let's
 ls -F Desktop
 ```
 
-The `shell-lesson-data` directory should be nestled within the `Desktop` directory. Let's print the contents of `shell-lesson-data` to get a peek at what's in there.
+The `shell-lesson-data` directory should be nestled within your home directory. Let's print the contents of `shell-lesson-data` to get a peek at what's in there.
 
 ```
-ls -F Desktop/shell-lesson-data
+ls -F shell-lesson-data
 ```
 Within `shell-lesson-data`, we see a directory called `exercise-data`. Let's toggle into this directory with the command `cd` (aka 'change directory').
 
 ```
-cd Desktop/shell-lesson-data/exercise-data
+cd shell-lesson-data/exercise-data
 ```
 
 You can go back directories by using `..` (which denotes the **parent** directory):
@@ -72,12 +72,12 @@ Instead of using the `..` notation, we can also use relative (partial) and absol
 
 Relative path (starting point is the current directory `Desktop`):
 ```
-cd Desktop/shell-lesson-data/exercise-data/alkanes
+cd shell-lesson-data/exercise-data/alkanes
 ```
 
 Absolute path (entire path from the root directory, indicated by a leading slash):
 ```
-cd /Users/<username>/Desktop/shell-lesson-data/exercise-data/alkanes
+cd /Users/<username>/shell-lesson-data/exercise-data/alkanes
 ```
 
 ### Shortcuts
