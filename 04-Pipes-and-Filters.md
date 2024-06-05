@@ -14,4 +14,33 @@ Okay so let's begin, we will start with directory -
 ```
 shell-lesson-data/exercise-data/alkanes 
 ```
+Let's list the files here -
+```
+ls
+```
+Next, let's run an example command -
+```
+wc ethane.pdb
+```
+Output -
+```
+      12      84     622 ethane.pdb
+```
+`wc` is the 'word count' command - It counts the number of lines, words, and characters in files (returning the values in that order from left to right).
+
+If we run the command `wc *.pdb`, the `*` in `*.pdb` matches zero or more characters, so the shell turns `*.pdb` into a list of all `.pdb` files in the current directory:
+```
+wc *.pdb
+```
+Output -
+```
+20  156  1158  cubane.pdb
+  12  84   622   ethane.pdb
+   9  57   422   methane.pdb
+  30  246  1828  octane.pdb
+  21  165  1226  pentane.pdb
+  15  111  825   propane.pdb
+ 107  819  6081  total
+```
+
 
