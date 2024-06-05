@@ -189,7 +189,11 @@ Output -
 ```
 Using `-n 1` with `head` tells it that we only want the first line of the file; `-n 20` would get the first 20, and so on. Since `sorted-lengths.txt` contains the lengths of our files ordered from least to greatest, the output of head must be the file with the fewest lines.
 
-:grey_exclamation: Redirecting to the same file
+
+***
+
+
+:grey_exclamation: REDIRECTING TO THE SAME FILE
 
 It’s a very bad idea to try redirecting the output of a command that operates on a file to the same file. For example:
 ```
