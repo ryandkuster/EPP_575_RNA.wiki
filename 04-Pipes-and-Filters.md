@@ -42,5 +42,21 @@ Output -
   15  111  825   propane.pdb
  107  819  6081  total
 ```
+Note that `wc *.pdb` also shows the total number of all lines in the last line of the output.
 
+If we run `wc -l` instead of just `wc`, the output shows only the number of lines per file:
+```
+wc -l *.pdb
+```
+Output -
+```
+20  cubane.pdb
+  12  ethane.pdb
+   9  methane.pdb
+  30  octane.pdb
+  21  pentane.pdb
+  15  propane.pdb
+ 107  total
+```
+The `-m` and `-w` options can also be used with the wc command to show only the number of characters or the number of words, respectively.
 
