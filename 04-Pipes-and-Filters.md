@@ -146,4 +146,54 @@ Now, if we run `sort -n numbers.txt`, then output looks like -
 19
 22
 ```
+Now, let's go back to the `alkanes` directory -
+```
+cd alkanes
+```
+and show or concatenate the contents of the `lengths.txt` file -
+```
+cat lengths.txt
+```
+Output -
+```
+      20 cubane.pdb
+      12 ethane.pdb
+       9 methane.pdb
+      30 octane.pdb
+      21 pentane.pdb
+      15 propane.pdb
+     107 total
+```
+We will also use the `-n` option to specify that the sort is numerical instead of alphanumerical. This does not change the file; instead, it sends the sorted result to the screen:
+```
+sort -n lengths.txt
+```
+Output -
+```
+  9  methane.pdb
+ 12  ethane.pdb
+ 15  propane.pdb
+ 20  cubane.pdb
+ 21  pentane.pdb
+ 30  octane.pdb
+107  total
+```
+We can put the sorted list of lines in another temporary file called `sorted-lengths.txt` by putting `> sorted-lengths.txt` after the command, just as we used `> lengths.txt` to put the output of `wc` into `lengths.txt`. Once we’ve done that, we can run another command called `head` to get the first few lines in `sorted-lengths.txt`:
+```
+sort -n lengths.txt > sorted-lengths.txt
+$ head -n 1 sorted-lengths.txt
+```
+Output -
+```
+  9  methane.pdb
+```
+Using `-n 1` with `head` tells it that we only want the first line of the file; `-n 20` would get the first 20, and so on. Since `sorted-lengths.txt` contains the lengths of our files ordered from least to greatest, the output of head must be the file with the fewest lines.
+
+:grey_exclamation: Redirecting to the same file
+
+It’s a very bad idea to try redirecting the output of a command that operates on a file to the same file. For example:
+```
+sort -n lengths.txt > lengths.txt
+```
+Doing something like this may give you incorrect results and/or delete the contents of `lengths.txt`.
 
