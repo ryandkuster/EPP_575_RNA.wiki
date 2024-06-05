@@ -2,7 +2,7 @@
 
 [Syllabus](https://github.com/ryandkuster/EPP_575_RNA/blob/main/docs/EPP_575_RNASeq_Syllabus.pdf)
 
-[Day 1 recording through SWC3](https://drive.google.com/file/d/1GPIZiPg2uYRcq_FOzskA_267x_tvAYP8/view?usp=share_link)
+[Day 1 recording through SWC3](https://drive.google.com/file/d/1GPIZiPg2uYRcq_FOzskA_267x_tvAYP8/view?usp=share_link)  
 [Day 1 recording SWC4 through end](https://drive.google.com/file/d/1GPIZiPg2uYRcq_FOzskA_267x_tvAYP8/view?usp=share_link)
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
