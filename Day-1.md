@@ -1,5 +1,7 @@
 ## Agenda
 
+[Syllabus](https://github.com/ryandkuster/EPP_575_RNA/blob/main/docs/EPP_575_RNASeq_Syllabus.pdf)
+
 [[Day 1 recording]]
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
@@ -19,3 +21,5 @@
 |11:00   |[04 Pipes and Filters](https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters)   |[SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)|Beant|
 |11:10   |                           |                                    |              |
 |11:20   | File formats: fastq       |                                    |              |
+
+# Day 1 Assignment:
