@@ -201,3 +201,84 @@ sort -n lengths.txt > lengths.txt
 ```
 Doing something like this may give you incorrect results and/or delete the contents of `lengths.txt`.
 
+***
+
+:bulb: WHAT DOES `>>` MEAN?
+We have seen the use of `>`, but there is a similar operator `>>` which works slightly differently. We’ll learn about the differences between these two operators by printing some strings. We can use the echo command to print strings e.g. use this command -
+```
+echo The echo command prints text
+```
+Output -
+```
+The echo command prints text
+```
+Now test the commands below to reveal the difference between the two operators:
+```
+echo hello > testfile01.txt
+```
+and -
+```
+echo hello >> testfile02.txt
+```
+
+***
+
+## Passing output to another command
+
+What if we want to use two commands but in a single line of code? We can do something like this -
+```
+sort -n lengths.txt | head -n 1
+```
+Output - 
+```
+  9  methane.pdb
+```
+The vertical bar, `|`, between the two commands is called a pipe. It tells the shell that we want to use the output of the command on the left as the input to the command on the right.
+
+This has removed the need for the `sorted-lengths.txt` file.
+
+## Combining multiple commands
+
+We can chain multiple commands using pipes. Let's start building those -
+```
+wc -l *.pdb | sort -n
+```
+Output -
+```
+   9 methane.pdb
+  12 ethane.pdb
+  15 propane.pdb
+  20 cubane.pdb
+  21 pentane.pdb
+  30 octane.pdb
+ 107 total
+```
+We can then send that output through another pipe, to `head`, so that the full pipeline becomes:
+```
+wc -l *.pdb | sort -n | head -n 1
+```
+
+:question: In our current directory, how can we find the files which have the least number of lines. How can we do that? (Use pipes)
+
+Now, let's back up one directory work with the file `shell-lesson-data/exercise-data/animal-counts/animals.csv`
+
+What if we just want the second column from this file?
+Use command - 
+```
+cut -d , -f 2 animals.csv
+```
+The `cut` command is used to remove or ‘cut out’ certain sections of each line in the file, and `cut` expects the lines to be separated into columns by a `Tab` character. A character used in this way is called a delimiter. In the example above we use the `-d` option to specify the comma as our delimiter character. We have also used the `-f` option to specify that we want to extract the second field (column). This gives the following output:
+```
+deer
+rabbit
+raccoon
+rabbit
+deer
+fox
+rabbit
+bear
+```
+
+:question: The `uniq` command filters out adjacent matching lines in a file. How could you extend this pipeline (using `uniq` and another command) to find out what animals the file contains (without any duplicates in their names)?
+
+
