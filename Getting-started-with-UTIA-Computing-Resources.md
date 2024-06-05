@@ -10,3 +10,4 @@ You'll need to first [create a Linux account through OIT](https://setuplinux.utk
 * Some other version of windows or Powershell not working? 
   * [[Using PowerShell for the first time]]
   * Try [mobaxterm](https://mobaxterm.mobatek.net/)
+  * If mobaxterm gives you issues, try the [portable version instructions](https://www.geeksforgeeks.org/how-to-install-mobaxterm-portable-edition-on-windows/).
