@@ -12,7 +12,7 @@
 |9:50    |                           |[[Lab 02: QC]]                      |Lav           |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
-|10:20   |[[[Mapping With STAR](https://docs.google.com/presentation/d/1DiLOJiwQJWiQbgqQFFIxgVxOTIo4SLTE/edit?usp=sharing&ouid=107066011727784164153&rtpof=true&sd=true)]]      |                                    |Lav           |
+|10:20   |[Mapping With STAR](https://docs.google.com/presentation/d/1DiLOJiwQJWiQbgqQFFIxgVxOTIo4SLTE/edit?usp=sharing&ouid=107066011727784164153&rtpof=true&sd=true)      |                                    |Lav           |
 |10:30   |                           |                                    |              |
 |10:40   |                           |[[Lab 03: Mapping with STAR]]       |Lav           |
 |10:50   |                           |                                    |              |
