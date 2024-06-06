@@ -1,6 +1,6 @@
 ## Agenda
 
-[Day 2 recording](https://drive.google.com/file/d/14OPfoYvIdJxXdpjW5opocJW94TfY3rF6/view?usp=share_link)
+[Day 2 recording](https://drive.google.com/file/d/14OPfoYvIdJxXdpjW5opocJW94TfY3rF6/view?usp=share_link)  
 [Day 2 recording RNA-Seq intro slides](https://drive.google.com/file/d/1yurpo1Id9iqBqf26w06Il1KA33F5gqsN/view?usp=share_link)
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
