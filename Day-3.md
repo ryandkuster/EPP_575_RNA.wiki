@@ -25,5 +25,5 @@
 
 [A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)  
 [RNA-seq differential expression studies: more sequence or more replication?](https://academic.oup.com/bioinformatics/article/30/3/301/228651?login=true)  
-[ENCODE best practices](https://www.encodeproject.org/about/experiment-guidelines/)
 [Optimization of an RNA-Seq Differential Gene Expression Analysis Depending on Biological Replicate Number and Library Size](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2018.00108/full)  
+[ENCODE best practices](https://www.encodeproject.org/about/experiment-guidelines/)  
