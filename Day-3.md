@@ -20,7 +20,7 @@
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
 
-## Day 2 Assignment:
+## Day 3 Assignment:
 
 Send the following to rkuster@utk.edu by the end of the day. If you have encountered any issues with accessing materials or command line functionality, please also indicate this in the email.
 
