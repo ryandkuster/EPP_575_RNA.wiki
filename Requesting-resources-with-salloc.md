@@ -40,3 +40,9 @@ ssh <nodeid>
 Your shell prompt should no longer read `login1` or `login2`, and should now show your node name. You are also automatically in your home directory, so be sure to change to where you'd like to be.
 
 To leave the shell, simply type the command `exit` and hit enter.
+
+To check the status of your slurm requests, you can run:
+
+```
+squeue -u <your_username>
+```
