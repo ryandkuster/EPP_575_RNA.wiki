@@ -5,7 +5,7 @@
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |catch up                   |                                    |              |
-|9:10    |Introduce dataset          |                                    |Ryan          |
+|9:10    |[Introduce dataset](https://docs.google.com/presentation/d/176w2ileT7rYOrbUiytSIfXAJjVWb6xYHSxM51HDBsB8/edit?usp=share_link)|                                    |Ryan          |
 |9:20    |                           |[[Lab 01: Tour of ISAAC NG]]        |Ryan          |
 |9:30    |[Library prep and trimming](https://docs.google.com/presentation/d/1bHomWT3y2YInABfl95HvJ-OtPSFHJmta/edit?usp=sharing&ouid=107066011727784164153&rtpof=true&sd=true) |                                    |Lav           |
 |9:40    |                           |                                    |              |
