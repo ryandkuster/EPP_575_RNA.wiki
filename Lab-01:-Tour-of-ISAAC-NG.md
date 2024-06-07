@@ -1,5 +1,9 @@
 # Lab 01: Tour of ISAAC-NG
 
+```
+ssh <your_username>@login.isaac.utk.edu
+```
+
 ## Check the raw data
 
 All raw data will be located in `/lustre/isaac/proj/UTK0298/data/raw`.
