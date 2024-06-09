@@ -7,7 +7,7 @@
 |9:00    |                           |                                    |              |
 |9:10    |Counting (HTSeq and featureCounts)|                             |Ryan          |
 |9:20    |Pseudoalignment with Salmon|                                    |Ryan          |
-|9:30    |                           |Lab 05: counting STAR               |Ryan          |
+|9:30    |                           |[[Lab 05: Read Counting]]           |Ryan          |
 |9:40    |                           |                                    |              |
 |9:50    |Count normalization and analysis|                               |Ryan          |
 |10:00   |                           |                                    |              |
