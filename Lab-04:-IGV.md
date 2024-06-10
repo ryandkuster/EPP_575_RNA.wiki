@@ -3,7 +3,7 @@ After running an alignment tool, you may be interested in visualizing how your r
 ⚠️ In order to catch up with our previous exercises, please scp (secure copy) these pre-indexed files to your device:
 
 ```
-scp -r /lustre/isaac/proj/UTK0298/completed/04_igv .
+scp -r scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac/proj/UTK0298/completed/04_igv .
 ```
 
 # Step 1: Index BAM files
