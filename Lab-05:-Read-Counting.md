@@ -59,6 +59,11 @@ featureCounts \
     Col_0h_rep1.Aligned.sortedByCoord.out.bam
 ```
 
+We can investigate the number of genes in our count file using:
+```
+wc -l Col_0h_rep1.counts.txt
+```
+
 ### 4. Count all samples from STAR
 
 
