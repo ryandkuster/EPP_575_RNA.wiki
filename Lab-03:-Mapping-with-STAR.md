@@ -141,9 +141,11 @@ for R1 in *_1.fastq.gz; do
     --runThreadN 4 \
     --readFilesCommand zcat \
     --outFileNamePrefix ${BASE}. \
-    --outSAMtype BAM SortedByCoordinate
+    --outSAMtype BAM SortedByCoordinate \
+    --outTmpDir ./tmp_${BASE}/
 done
 ```
+:star Thanks Marcin for suggesting the --outTmpDir workaround!
 
 To request for this script to run, you invoke the script as follows:
 ```
