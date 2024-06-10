@@ -95,8 +95,8 @@ featureCounts \
     -g ID \
     -F GTF \
     -a genomic_modified.gff \
-    -o Col_0h_rep1.counts.txt \
-    Col_0h_rep1.Aligned.sortedByCoord.out.bam
+    -o ${BASE}.counts.txt \
+    ${BASE}.Aligned.sortedByCoord.out.bam
 done
 ```
 
