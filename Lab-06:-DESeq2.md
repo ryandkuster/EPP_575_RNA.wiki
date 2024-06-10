@@ -26,7 +26,7 @@ The R script `DESeq_STAR.R` which can be found in EPP_575_RNA/data/R_materials/D
 
 ### DESeq_STAR.R file contents
 
-```
+```r
 library(DESeq2)
 library(pheatmap)
 
