@@ -67,6 +67,19 @@ ln -s ../03_mapping_star/*.bam .
 ```
 
 ```
+featureCounts \
+    -p \
+    -s 2 \
+    -T 4 \
+    -t gene \
+    -g ID \
+    -F GTF \
+    -a genomic_modified.gff \
+    -o combined.counts.txt \
+    *bam
+```
+
+```
 for i in *bam ; do
 BASE=$( basename ${i%%.Aligned.sortedByCoord.out.bam} )
 featureCounts \
