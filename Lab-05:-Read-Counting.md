@@ -84,6 +84,9 @@ featureCounts \
     *bam
 ```
 
+
+**OPTIONAL**: If you have multiple files, a `for` loop can be employed.
+
 ```
 for i in *bam ; do
 BASE=$( basename ${i%%.Aligned.sortedByCoord.out.bam} )
