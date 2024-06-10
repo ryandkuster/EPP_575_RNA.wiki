@@ -6,7 +6,7 @@
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |ISAAC-NG                   |                                    |Izaak         |
 |9:10    |                           |                                    |              |
-|9:20    |                           |[[[Lab 06: DESeq2]]                 |Ryan|
+|9:20    |                           |[[Lab 06: DESeq2]]                 |Ryan|
 |9:30    |                           |                                    |              |
 |9:40    |                           |                                    |              |
 |9:50    |Gene annotation and gene ontology|                                    |Beant|
