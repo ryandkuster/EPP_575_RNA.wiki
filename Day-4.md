@@ -9,7 +9,7 @@
 |9:20    |[Pseudoalignment with Salmon](https://docs.google.com/presentation/d/1ZSgXC4yJkuwQrx6O1scihr2PdY8ghny_BJCkFx4mxLM/edit?usp=share_link)|                                    |Ryan          |
 |9:30    |                           |[[Lab 05: Read Counting]]           |Ryan          |
 |9:40    |                           |                                    |              |
-|9:50    |[Count normalization and analysis]()|                               |Ryan          |
+|9:50    |[Count normalization and analysis](https://docs.google.com/presentation/d/1UfRNi5ZccvYMhTTxjEgOi8heV4D1evXc5zPa2N4A7HY/edit?usp=sharing)|                               |Ryan          |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |                           |                                    |              |
