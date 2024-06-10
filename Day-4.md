@@ -16,6 +16,6 @@
 |10:30   |                           |                                    |              |
 |10:40   |                           |Lab 06: set up RStudio and packages |Meher         |
 |10:50   |                           |                                    |              |
-|11:00   |                           |Lab 06: run DESeq2 and discuss results/plots)|              |
+|11:00   |                           |[[Lab 06: run DESeq2]]              |              |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
