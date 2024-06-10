@@ -9,6 +9,22 @@ Today we'll use the program [featureCounts](https://subread.sourceforge.net/feat
 
 ## Steps
 
+### Before we begin
+
+Go ahead and request resources:
+
+```
+#!/bin/bash
+
+salloc --account isaac-utk0298 \
+       --partition=short \
+       --qos=short \
+       --nodes=1 \
+       --ntasks=4 \
+       --mem=5G \
+       --time=0-02:30:00
+```
+
 ### 1. Prepare a counts directory
 
 Change to your analysis directory and run the following:
