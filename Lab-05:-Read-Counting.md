@@ -43,7 +43,7 @@ ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
 ### 3. Load and run featureCounts
 ```
 module load anaconda3/2023.09
-conda activate /lustre/isaac/proj/UTK0298/conda/htseq
+conda activate /lustre/isaac/proj/UTK0298/conda/featurecounts
 ```
 
 ```
