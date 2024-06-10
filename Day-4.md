@@ -19,3 +19,10 @@
 |11:00   |                           |[[Lab 06: DESeq2]]              |              |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
+
+
+## Day 4 Assignment:
+
+Send the following to rkuster@utk.edu by the end of the day. If you have encountered any issues with accessing materials or command line functionality, please also indicate this in the email.
+
+
