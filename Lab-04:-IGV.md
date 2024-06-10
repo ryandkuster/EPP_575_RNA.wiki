@@ -4,13 +4,13 @@ After running an alignment tool, you may be interested in visualizing how your r
 
 
 ```
-scp -r scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/completed/04_igv .
+scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/completed/04_igv .
 ```
 
 if this creates a port error, try:
 
 ```
-scp -r scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac/proj/UTK0298/completed/04_igv .
+scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac/proj/UTK0298/completed/04_igv .
 ```
 
 # Step 1: Index BAM files
