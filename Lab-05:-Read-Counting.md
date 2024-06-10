@@ -18,9 +18,9 @@ mkdir 05_count
 cd 05_count
 ```
 
-### 2. Link the bam file from your previous STAR mapping results along with the gff file.
+### 2. Link the bam files from the previous STAR mapping results along with the gff file.
 ```
-ln -s ../03_mapping_star/Col_0h_rep1.Aligned.sortedByCoord.out.bam .
+ln -s /lustre/isaac/proj/UTK0298/completed/03_mapping_star/*bam .
 ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
 ```
 
