@@ -1,5 +1,7 @@
 After running an alignment tool, you may be interested in visualizing how your reads align with your genome of interest. A popular tool for this job is Broad Institute's [Interactive Genome Viewer (IGV)](https://software.broadinstitute.org/software/igv/), a Java-based desktop application for viewing large, integrated genomics datasets. IGV supports a wide variety of data types, including the results of STAR Alignment. This Lab will teach you how to download IGV, how to load your data into IGV, and how to use IGV.
 
+https://igv.org/app/
+
 ⚠️ In order to catch up with our previous exercises, please scp (secure copy) these pre-indexed files to your device:
 
 
