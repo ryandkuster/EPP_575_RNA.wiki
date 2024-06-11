@@ -36,7 +36,6 @@ Send a screenshot or saved image of the original MA plot, then, adjust the alpha
 
 Finally, don't forget that the *Journal Article Writing Assignment* is due one week from today on June 18th. Please feel free to turn this in earlier.
 
-```
 Each student will select a peer-reviewed journal article about RNA-Seq analysis relevant to their field of research and write a two page summary and critical review of the experimental design and analysis methods, due the following Tuesday, June 18th. Email to [rkuster@utk.edu](mailto:rkuster@utk.edu).
 
 The document should cover the following topics:
@@ -45,4 +44,3 @@ The document should cover the following topics:
 - Is the technology selected appropriate for addressing the hypothesis? (8 points)
 - What is the experimental design? What were the technical/biological replicates, if present? What software was used? (8 points)
 - What do you think are the strengths or weaknesses of the paper? (8 points)
-```
