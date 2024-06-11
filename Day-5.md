@@ -67,3 +67,11 @@ Submit a service request
 
 Office hours  
 OIT HPSC Workshop Recordings: https://oit.utk.edu/hpsc/overview/workshop-recordings/
+
+
+## Single cell resources
+
+Single-cell best practices – https://www.sc-best-practices.org/preamble.html  
+Best practices for single-cell analysis across modalities — A review by the authors of guide above.   https://doi.org/10.1038/s41576-023-00586-w
+
+scverse tutorials – https://scverse.org/learn/
