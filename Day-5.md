@@ -44,3 +44,26 @@ The document should cover the following topics:
 - Is the technology selected appropriate for addressing the hypothesis? (8 points)
 - What is the experimental design? What were the technical/biological replicates, if present? What software was used? (8 points)
 - What do you think are the strengths or weaknesses of the paper? (8 points)
+
+## UTK Bioinformatics Resources and HPSC links
+
+OIT HPSC homepage  
+https://oit.utk.edu/hpsc
+
+Bioinformatics Computing Support | OIT HPSC  
+https://tiny.utk.edu/BCS
+
+Fundamentals of HPC for Bioinformatics workshop series  
+https://tiny.utk.edu/HPC-Bioinformatics
+
+Sign up for the UT Bioinformatics Monthly newsletter  
+https://tiny.utk.edu/BioinformaticsNewsletter
+
+Getting Help  
+Call the OIT Help Desk at [(865) 974-9900](tel:8659749900)
+
+From the OIT HPSC homepage (https://oit.utk.edu/hpsc):  
+Submit a service request
+
+Office hours  
+OIT HPSC Workshop Recordings: https://oit.utk.edu/hpsc/overview/workshop-recordings/
