@@ -16,6 +16,11 @@ You'll need your count file from the featureCounts step. Use `scp` to copy it to
 scp <your_netid>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/analysis/<your_folder>/05_count/combined.counts.txt .
 ```
 
+if you don't have the file, you can grab it from the `completed` directory:
+```
+scp <your_netid>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0298/completed/05_counts/combined.counts.txt
+```
+
 Wherever you end up copying the counts file, you'll need to modify the path to this folder in the R script in the following line:
 
 ```
