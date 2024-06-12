@@ -1,6 +1,6 @@
 ## Agenda
 
-[[Day 5 recording]]
+[Day 5 recording](https://drive.google.com/file/d/1YC9WYZunjAc8VBG-eEhAG7Nx6tcYAFmd/view?usp=share_link)
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
