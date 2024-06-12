@@ -11,7 +11,7 @@
 |9:40    |                           |                                    |              |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
-|10:20   |scRNA-Seq                  |                                    |Trevor        |
+|10:20   |[scRNA-Seq](https://docs.google.com/presentation/d/15emHy4m1P_-aFKnaElvaTJusXPv0VJXlKbLu7LC-6Wk/edit?usp=share_link)|                                    |Trevor        |
 |10:30   |                           |                                    |              |
 |10:40   |                           |                                    |                |
 |10:50   | [Gene Ontology](https://docs.google.com/presentation/d/1yp3-H2OdkWdB7t_ERc5l3jl76kMTsejj/edit?usp=drive_link&ouid=105960712942671410972&rtpof=true&sd=true) |[Lab 07: GO lab](https://github.com/ryandkuster/EPP_575_RNA/blob/main/data/R_materials/gene_ontology.R)|Beant|
